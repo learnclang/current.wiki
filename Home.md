@@ -9,9 +9,9 @@ The goal of this project is to implement a monophonic synthesizer called "tc_syn
 
 The following features MUST be included:
 
-- Sine wave
+- The sound to be played is a sine wave
 - Keys C3 to C4, including black keys
-- Playable on keyboard, QWERTY for white keys, 12345 for black keys
+- Playable on a keyboard - QWERTY for white keys, 12345 for black keys
 
 ### Extra Credit
 
