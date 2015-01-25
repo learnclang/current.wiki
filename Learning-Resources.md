@@ -1,3 +1,5 @@
+A collection of learning resources about programming synthesizers.
+
 ## PortAudio
 
 [PortAudio][] is a free, cross-platform, open-source, audio I/O library. Below is a list of resource for learning more about it, and audio programming in general.
