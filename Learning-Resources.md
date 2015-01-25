@@ -10,3 +10,9 @@ A collection of learning resources about programming synthesizers.
 - [Book](http://music.columbia.edu/cmc/MusicAndComputers/)
 
 [PortAudio]: http://portaudio.com/
+
+## ALSA
+
+ALSA is a low-level Linux sound library.
+
+- [Cursynth](http://www.gnu.org/software/cursynth/)
